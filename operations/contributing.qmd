@@ -1,0 +1,62 @@
+---
+title: "Maintaining This Documentation"
+subtitle: "How UofT ASIC directors and members edit, preview, and publish pages on this Quarto site."
+---
+
+This documentation site is built with **[Quarto](https://quarto.org/)**, an open-source publishing system that compiles Markdown (`.qmd`) files into a static HTML website deployed automatically via GitHub Pages.
+
+## Scope boundary
+
+Keep content in the right repository so students and partners always know where to look:
+
+- **Put here (`uoftasic/docs`)**: Team organization, governance, program and initiative handbooks, membership and directorship guides, sponsorship info, brand assets, and operational procedures.
+- **Put on [edu.uoftasic.com](https://edu.uoftasic.com)**: Technical chip design courses, EDA toolchain setup, Verilog/SystemVerilog or SPICE tutorials, and Tiny Tapeout technical workflows.
+- **Put on [uoftasic.com](https://uoftasic.com)**: Public project showcases, blog posts, and top-level team landing pages.
+
+## Local development
+
+### Install Quarto
+Download and install the [Quarto CLI](https://quarto.org/docs/get-started/) for your platform, then verify that it is available:
+
+```bash
+quarto --version
+```
+
+### Preview the site locally
+Clone the repository and start a live-reloading preview server from the repository root:
+
+```bash
+git clone https://github.com/uoftasic/docs.git
+cd docs
+quarto preview
+```
+
+Quarto watches for file changes and automatically refreshes your browser as you edit `.qmd` pages or `_quarto.yml`.
+
+### Build for production
+To verify that the entire site compiles cleanly into `_site/`:
+
+```bash
+quarto render
+```
+
+## Adding a new page
+
+1. Create a `.qmd` file in the appropriate section directory (`organization/`, `initiatives/`, `membership/`, `partnerships/`, or `operations/`).
+2. Start the file with YAML frontmatter:
+
+```yaml
+---
+title: "Page Title"
+subtitle: "One-line summary of the page."
+---
+```
+
+3. Register the page in `_quarto.yml` under `website.sidebar.contents` so it appears in the navigation sidebar and page-to-page links.
+
+## Pull request workflow
+
+1. Create a feature branch from `main` (for example, `docs/update-canmux-dates`).
+2. Run `quarto render` locally to confirm there are no syntax errors or broken links.
+3. Open a pull request against `main` on [github.com/uoftasic/docs](https://github.com/uoftasic/docs).
+4. Once merged to `main`, GitHub Actions automatically renders and deploys the updated site to GitHub Pages.

@@ -1,0 +1,42 @@
+---
+title: "Team Structure and Governance"
+subtitle: "Leadership, subteam directorships, and how UofT ASIC organizes work across the academic year."
+---
+
+UofT ASIC operates as a flat, initiative-driven student engineering team. Executive leads coordinate overall direction, shuttle allocations, and cross-university partnerships, while subteam directors own specific operational and programmatic areas.
+
+## Organizational overview
+
+```{mermaid}
+flowchart LR
+    Exec["Executive Leadership"]
+    Exec --> Edu["Education"]
+    Exec --> Comp["Design Kompetition & Projects"]
+    Exec --> Hack["IC Hackathon Organization"]
+    Exec --> CanMUX["CanMUX (U of T Liaison)"]
+    Exec --> Web["Webmaster & Infrastructure"]
+    Exec --> Socials["Socials & Graphics"]
+```
+
+## Leadership and subteam roles
+
+| Role or subteam | Responsibilities | Recruitment |
+| --- | --- | --- |
+| Executive leadership | Team strategy, university and industry relations, shuttle coordination, and budget oversight (led by **Vraj Prajapati** and **Saptarshi Talukdar**) | Annual transition |
+| Education director | Developing and maintaining courses on [edu.uoftasic.com](https://edu.uoftasic.com), organizing workshops, and coordinating technical guest lectures | Rolling |
+| Design Kompetition leads | Reviewing rolling project proposals, running milestone check-ins, and guiding student teams toward tapeout | Rolling |
+| IC Hackathon director | Planning the spring reading-week seven-day design sprint, workshops, mentors, judging, and sponsor prizes | Rolling |
+| CanMUX U of T liaison | Coordinating with partner Canadian universities (UWaterloo, UCalgary, York University) on the annual undergraduate microelectronics expo | Rolling |
+| Webmaster | Maintaining `uoftasic.com`, `edu.uoftasic.com`, `docs.uoftasic.com`, GitHub organization tooling, and public infrastructure | Rolling |
+| Socials and graphics | Visual design, announcements, event promotion, and community outreach across Instagram, Discord, and Luma | Rolling |
+
+## Governance and policies
+
+::: {.callout-note}
+## Placeholder section
+Add links or dedicated pages here for the team constitution, annual election or handover timeline, budget approval process, and meeting cadence as formal governance documents are ratified.
+:::
+
+- **Decision making**: Subteam directors have autonomy over day-to-day execution within their initiative. Cross-team commitments (such as shuttle slot funding, sponsorship agreements, and major event dates) are coordinated with executive leadership.
+- **Transparency**: Public project repositories, course material, and team documentation are maintained openly under [github.com/uoftasic](https://github.com/uoftasic) wherever practical.
+- **Director recruitment**: Subteam director openings are filled on a rolling basis. See [Membership and Roles](../membership/index.qmd) for how to apply.

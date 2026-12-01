@@ -1,0 +1,39 @@
+---
+title: "Membership and Roles"
+subtitle: "How to join UofT ASIC as a general member, propose a project, or apply for a subteam directorship."
+---
+
+Membership in UofT ASIC is open year-round to any University of Toronto student. No prior hardware, Verilog, or tapeout experience is required to get started.
+
+## General membership
+
+General members can participate in workshops, work through courses on [edu.uoftasic.com](https://edu.uoftasic.com), compete in the IC Hackathon, and join or propose projects in the Design Kompetition.
+
+1. Fill out the [UofT ASIC membership form](https://docs.google.com/forms/d/e/1FAIpQLSfcVjaUK3G8a9eFQeG-YlMoNPaecRLAIPZiuMQzkatFe4FCpQ/viewform?usp=publish-editor).
+2. Join the [UofT ASIC Discord](https://discord.gg/hrJnP5UsGz).
+3. Introduce yourself and share which initiatives or tracks you want to work on.
+
+## Subteam directorships
+
+We recruit directors for subteams including **Education**, **IC Hackathon Organization**, **CanMUX (U of T Liaison)**, **Webmaster**, and **Socials and Graphics** on a rolling basis.
+
+To apply for a director role:
+
+1. Email **[team@uoftasic.com](mailto:team@uoftasic.com)** with the role you are interested in.
+2. Include a brief note on why you want to lead that area plus any relevant portfolio links, GitHub repositories, or past organizing experience.
+3. The executive team will follow up with interview details.
+
+## Proposing a chip project
+
+Members ready to lead or build an integrated circuit project can submit a rolling proposal to the [Design Kompetition](../initiatives/design-kompetition.qmd). Proposals outline milestones, development structure, director involvement, and technical references.
+
+## Member expectations and community standards
+
+::: {.callout-note}
+## Placeholder section
+Add the team's formal Code of Conduct, safety and lab-access policies, and repository contribution standards here once published.
+:::
+
+- **Respectful collaboration**: Maintain an inclusive, constructive environment across Discord, workshops, code reviews, and campus events.
+- **Open-source spirit**: Document decisions, share progress clearly, and leave repositories and guides cleaner for the next cohort of students.
+- **Follow-through on shared resources**: Projects allocated shuttle tiles or sponsored hardware are expected to meet agreed review milestones and publish bring-up documentation.

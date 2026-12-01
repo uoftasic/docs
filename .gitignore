@@ -1,0 +1,18 @@
+# Quarto build & cache artifacts
+/.quarto/
+/_site/
+/_freeze/
+
+# macOS / Editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python / Jupyter caches (if computational notebooks are added later)
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+**/*.quarto_ipynb

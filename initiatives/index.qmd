@@ -1,0 +1,23 @@
+---
+title: "Initiatives Overview"
+subtitle: "Programs and activities UofT ASIC runs throughout the academic year."
+---
+
+UofT ASIC's work runs across four pillars during the academic year: learning about IC design, designing real chips, growing open-source EDA tools, and building an undergraduate microelectronics community across Canada.
+
+## Program summary
+
+| Pillar | Initiative | Cadence | Overview |
+| --- | --- | --- | --- |
+| Learning about IC design | [Education series and guest lectures](education-and-fossi.qmd) | Year-round | Self-paced courses hosted at [edu.uoftasic.com](https://edu.uoftasic.com) plus industry and academic guest talks |
+| Designing ICs | [Design Kompetition](design-kompetition.qmd) | Rolling proposals, ~6-month cycles | Student-pitched IC projects guided from proposal through verification and silicon tapeout |
+| Designing ICs | [IC Hackathon](ic-hackathon.qmd) | Spring reading week (7 days) | Flagship week-long hardware design sprint with onboarding workshops, mentorship, and judging |
+| Growing the tools | [FOSSi Foundation contributions](education-and-fossi.qmd#fossi-foundation-contributions) | Announced as opportunities open | Open-source CAD and EDA software contributions supporting the broader silicon community |
+| Building a community | [CanMUX](canmux.qmd) | Annual conference | Cross-Canada undergraduate IC design expo co-organized with partner universities |
+| Building a community | [Socials, graphics, and webmaster](../operations/index.qmd) | Year-round | Outreach, visual identity, and web infrastructure supporting all team programs |
+
+## Choosing where to participate
+
+- **New to chip design?** Start with the self-paced onboarding courses at [edu.uoftasic.com](https://edu.uoftasic.com) and attend an upcoming workshop or guest lecture on our [Luma calendar](https://lu.ma/uoft-asic).
+- **Ready to build a chip?** Pitch or join a team through the [Design Kompetition](design-kompetition.qmd) or sign up for the spring [IC Hackathon](ic-hackathon.qmd).
+- **Interested in organizing or outreach?** Explore open subteam roles under [Membership and Roles](../membership/index.qmd).

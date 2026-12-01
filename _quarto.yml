@@ -1,0 +1,108 @@
+project:
+  type: website
+  output-dir: _site
+
+execute:
+  freeze: auto
+
+website:
+  title: "UofT ASIC Docs"
+  description: "Public organizational documentation, initiatives, governance, and handbook for the University of Toronto ASIC Design Team."
+  # Update site-url if deploying to a custom domain (e.g., https://docs.uoftasic.com)
+  site-url: https://uoftasic.github.io/docs
+  repo-url: https://github.com/uoftasic/docs
+  repo-branch: main
+  repo-actions: [edit, source, issue]
+  favicon: assets/brand/favicon.svg
+  bread-crumbs: true
+  page-navigation: true
+  search:
+    location: navbar
+    type: overlay
+
+  navbar:
+    logo: assets/brand/favicon.svg
+    logo-alt: "UofT ASIC"
+    pinned: true
+    left:
+      - text: "Organization"
+        href: organization/index.qmd
+      - text: "Initiatives"
+        href: initiatives/index.qmd
+      - text: "Membership"
+        href: membership/index.qmd
+      - text: "Partnerships"
+        href: partnerships/index.qmd
+      - text: "Operations"
+        href: operations/index.qmd
+    right:
+      - text: "Education"
+        href: https://edu.uoftasic.com
+      - icon: globe
+        href: https://uoftasic.com
+        aria-label: "UofT ASIC Website"
+      - icon: discord
+        href: https://discord.gg/hrJnP5UsGz
+        aria-label: "UofT ASIC Discord"
+      - icon: github
+        href: https://github.com/uoftasic/docs
+        aria-label: "GitHub Repository"
+
+  sidebar:
+    style: docked
+    collapse-level: 2
+    contents:
+      - text: "Overview"
+        href: index.qmd
+      - section: "Organization"
+        href: organization/index.qmd
+        contents:
+          - organization/structure.qmd
+      - section: "Initiatives"
+        href: initiatives/index.qmd
+        contents:
+          - initiatives/design-kompetition.qmd
+          - initiatives/ic-hackathon.qmd
+          - initiatives/canmux.qmd
+          - initiatives/education-and-fossi.qmd
+      - section: "Membership"
+        href: membership/index.qmd
+      - section: "Partnerships"
+        href: partnerships/index.qmd
+      - section: "Operations"
+        href: operations/index.qmd
+        contents:
+          - operations/contributing.qmd
+
+  page-footer:
+    border: false
+    left: "© UofT ASIC Team · University of Toronto"
+    center: "Public team documentation."
+    right:
+      - text: "uoftasic.com"
+        href: https://uoftasic.com
+      - text: "edu.uoftasic.com"
+        href: https://edu.uoftasic.com
+      - text: "GitHub"
+        href: https://github.com/uoftasic
+      - text: "Discord"
+        href: https://discord.gg/hrJnP5UsGz
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/light.scss]
+      dark: [darkly, styles/dark.scss]
+    css: styles/custom.css
+    include-in-header:
+      - text: |
+          <meta name="theme-color" content="#1E3765">
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    smooth-scroll: true

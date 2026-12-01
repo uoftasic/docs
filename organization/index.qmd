@@ -1,0 +1,31 @@
+---
+title: "Organization and Mission"
+subtitle: "Why UofT ASIC exists, what we aim to build, and how our public platforms fit together."
+---
+
+The **UofT ASIC Team** is an undergraduate student-run design organization at the **University of Toronto** dedicated to integrated circuit (IC) design. While students encounter individual pieces of chip design across Electrical and Computer Engineering coursework, few get the opportunity to take a design all the way to physical silicon fabrication. UofT ASIC exists to close that gap.
+
+Working with [Tiny Tapeout](https://tinytapeout.com/) and the [Free and Open Source Silicon (FOSSi) Foundation](https://fossi-foundation.org/), we enable undergraduates to design, verify, and tape out digital, analog, and mixed-signal integrated circuits using open-source EDA tools. Membership is open to any interested U of T student with no prior tapeout experience required.
+
+## Core mission
+
+1. **Create practical IC design opportunities for students** by taking undergraduate projects from initial proposal through fabrication and bring-up.
+2. **Contribute back to the open-source silicon community** through open hardware projects, reproducible coursework, and EDA tooling contributions.
+3. **Build open public resources** so anyone interested in integrated circuit design can learn and participate regardless of background.
+
+## Milestones
+
+- **Two years of grassroots growth**: Built an open-source undergraduate IC community at the University of Toronto from the ground up.
+- **First silicon tapeout (November 2025)**: Taped out [SimProc](https://uoftasic.com/projects/simproc/), an undergraduate-designed 8-bit processor, on Tiny Tapeout's `TTSKY25b` shuttle.
+- **Inaugural IC Hackathon (Spring 2026)**: Ran a seven-day hardware design sprint demonstrating what undergraduates can design and submit in one week with focused mentorship.
+- **Open Education Portal**: Launched [edu.uoftasic.com](https://edu.uoftasic.com) with 12 open self-paced courses spanning onboarding, analog, digital, Tiny Tapeout workflows, and PCB design.
+
+## Web ecosystem
+
+UofT ASIC splits public information across three dedicated properties so each site stays focused:
+
+| Property | Purpose | Audience |
+| --- | --- | --- |
+| [uoftasic.com](https://uoftasic.com) | Public front door, taped-out project showcase, blog writing, and join page | Prospective members, general public, industry |
+| [edu.uoftasic.com](https://edu.uoftasic.com) | Self-paced technical courses (`IC101`, `AD101` to `AD202`, `DD101` to `DD202`, `IC102`, `PCB101`) and Docker EDA workbench | Students learning IC design and preparing tapeouts |
+| `docs.uoftasic.com` (this site) | Team-level handbook covering organization, initiatives, governance, membership, partnerships, and operations | Members, directors, sponsors, partner schools |

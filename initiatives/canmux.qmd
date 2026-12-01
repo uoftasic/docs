@@ -1,0 +1,35 @@
+---
+title: "CanMUX"
+subtitle: "Canadian Microelectronics Undergraduate eXpo, a national inter-university IC design conference."
+---
+
+**CanMUX** (Canadian Microelectronics Undergraduate eXpo) is a cross-Canada undergraduate microelectronics conference built in partnership with student hardware and ASIC teams across Canadian universities.
+
+## Partner network
+
+Undergraduate IC design is growing rapidly across Canada. UofT ASIC partners with student organizations at peer institutions including:
+
+- **University of Toronto** (UofT ASIC)
+- **University of Waterloo**
+- **University of Calgary**
+- **York University**
+
+## Purpose and format
+
+CanMUX brings together undergraduate chip designers, faculty, and semiconductor industry partners from across Canada to:
+
+- **Showcase student silicon and projects**: Present completed tapeouts, architectures, verification results, and bring-up demos from student teams nationwide.
+- **Connect students and industry**: Host keynote talks, technical panels, and recruiting booths connecting companies with undergraduate hardware talent.
+- **Share open-source knowledge**: Strengthen collaboration across Canadian university IC clubs on shared curricula, open-source EDA workflows, and shuttle coordination.
+
+## U of T involvement
+
+UofT ASIC maintains a dedicated **CanMUX U of T Liaison** directorship responsible for coordinating with partner schools, organizing U of T student participation and project demos, and supporting national sponsorship outreach.
+
+- **Students interested in helping organize or present**: Reach out on the [UofT ASIC Discord](https://discord.gg/hrJnP5UsGz) or apply for a subteam role via [Membership and Roles](../membership/index.qmd).
+- **Industry partners**: CanMUX offers national recruiting booths and keynote opportunities. See [Sponsorship and Partnerships](../partnerships/index.qmd).
+
+::: {.callout-note}
+## Placeholder section
+Update this page with annual conference dates, host campus details, call-for-demos deadlines, and archived talks as each edition is announced.
+:::

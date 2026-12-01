@@ -1,0 +1,132 @@
+/*-- scss:defaults --*/
+
+// UofT ASIC Dark Theme — deep U of T marine dark companion
+$primary: #7CC4E8;
+$secondary: #38A3C7;
+$info: #38A3C7;
+$warning: #F1C500;
+$danger: #E86A58;
+
+$body-bg: #0D1526;
+$body-color: #EDF2FA;
+$link-color: #7CC4E8;
+$link-hover-color: #BAE6FD;
+$border-color: #24344F;
+
+$border-radius: 3px;
+$border-radius-sm: 3px;
+$border-radius-lg: 4px;
+
+$font-family-sans-serif: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$font-size-root: 16px;
+$font-size-base: 1rem;
+$line-height-base: 1.65;
+
+$navbar-bg: #111C33;
+$navbar-fg: #EDF2FA;
+$navbar-hl: #F1C500;
+
+$sidebar-bg: #111A2E;
+$sidebar-fg: #B4C3DB;
+$sidebar-hl: #7CC4E8;
+
+$footer-bg: #091020;
+$footer-fg: #B4C3DB;
+
+$code-bg: #152138;
+$code-color: #93D5F6;
+
+$callout-color-note: #7CC4E8;
+$callout-color-tip: #38A3C7;
+$callout-color-warning: #F1C500;
+$callout-color-important: #E86A58;
+$callout-color-caution: #E86A58;
+
+/*-- scss:rules --*/
+
+:root {
+  --asic-blue: #7CC4E8;
+  --asic-blue-hover: #BAE6FD;
+  --asic-teal: #38A3C7;
+  --asic-teal-ink: #7CC4E8;
+  --asic-red: #E86A58;
+  --asic-purple: #A763B5;
+  --asic-yellow: #F1C500;
+
+  --asic-bg: #0D1526;
+  --asic-surface: #141F35;
+  --asic-surface-hover: #1B2945;
+  --asic-ink: #EDF2FA;
+  --asic-ink-muted: #A8B8D2;
+  --asic-rule: #24344F;
+  --asic-rule-subtle: #1B2842;
+
+  --asic-cta-bg: #F1C500;
+  --asic-cta-bg-hover: #FFD426;
+  --asic-cta-fg: #14171F;
+
+  --asic-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --asic-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.navbar {
+  background-color: #111C33;
+  border-bottom: 1px solid var(--asic-rule);
+}
+
+.navbar-logo {
+  filter: brightness(0) invert(1);
+}
+
+.navbar-brand,
+.navbar-title {
+  color: #EDF2FA !important;
+}
+
+.navbar .nav-link,
+.navbar .quarto-navbar-tools .quarto-navigation-tool {
+  color: #B4C3DB !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .quarto-navbar-tools .quarto-navigation-tool:hover {
+  color: #FFFFFF !important;
+}
+
+.navbar .nav-link.active {
+  color: #B4C3DB !important;
+}
+
+.navbar .nav-link.active:hover {
+  color: #FFFFFF !important;
+}
+
+.sidebar {
+  background-color: #111A2E;
+  border-right: 1px solid var(--asic-rule);
+}
+
+.sidebar .sidebar-item a.active {
+  color: #7CC4E8 !important;
+  font-weight: 600;
+}
+
+.quarto-secondary-nav {
+  background-color: #111C33 !important;
+  border-bottom: 1px solid var(--asic-rule) !important;
+}
+
+.nav-footer {
+  background-color: #091020;
+  color: #B4C3DB;
+  border-top: 1px solid var(--asic-rule);
+}
+
+.nav-footer a {
+  color: #DCE5F2;
+}
+
+.nav-footer a:hover {
+  color: #FFFFFF;
+}

@@ -1,0 +1,36 @@
+---
+title: "Education Series, Guest Lectures, and FOSSi"
+subtitle: "Program overview for internal training, speaker events, and open-source EDA software contributions."
+---
+
+Two core pillars of UofT ASIC focus on lowering the barrier to learning chip design and strengthening the open-source software ecosystem behind it.
+
+## Internal education series
+
+UofT ASIC develops and maintains a free, self-paced curriculum designed to take undergraduates from zero prior chip design experience to submitting real layouts for fabrication.
+
+::: {.callout-tip}
+## Access the courses and workbench
+All course modules, exercises, and setup guides for the Docker EDA workbench live on our dedicated education portal at **[edu.uoftasic.com](https://edu.uoftasic.com)**.
+:::
+
+At a team-program level, the curriculum is organized into three tracks:
+
+| Track | Scope | Course portal |
+| --- | --- | --- |
+| Onboarding and core | Tool setup (`IC101`), Tiny Tapeout repository workflows (`IC102-A` and `IC102-D`), and KiCad PCB bring-up (`PCB101`) | [edu.uoftasic.com](https://edu.uoftasic.com) |
+| Analog track | Signals, SKY130 passive and nonlinear devices, custom layout, and mixed-signal design (`AD101` through `AD202`) | [edu.uoftasic.com](https://edu.uoftasic.com) |
+| Digital track | Digital logic, SystemVerilog on FPGAs and ASICs, cocotb and UVM verification, HLS, and computer architecture (`DD101` through `DD202`) | [edu.uoftasic.com](https://edu.uoftasic.com) |
+
+Course authoring, maintenance, and mentoring are coordinated by the **Education Director** and course contributors using our public [course template](https://uoftasic.com/course-template/) and [workspace repository](https://github.com/uoftasic/workspace).
+
+## Guest lectures and workshops
+
+Throughout the fall and winter terms, UofT ASIC hosts guest talks from semiconductor industry engineers and academic researchers that connect classroom theory to professional IC engineering practice.
+
+- **Schedule and RSVPs**: All upcoming talks, workshops, and IC Jam Seshes are posted on our [Luma calendar](https://lu.ma/uoft-asic).
+- **Speaking opportunities**: Industry engineers and alumni interested in hosting a guest lecture or technical workshop can reach out via [Sponsorship and Partnerships](../partnerships/index.qmd) or email [team@uoftasic.com](mailto:team@uoftasic.com).
+
+## FOSSi Foundation contributions
+
+Chip design depends on open-source Electronic Design Automation (EDA) software maintained by the broader [Free and Open Source Silicon (FOSSi) Foundation](https://fossi-foundation.org/) community. For students interested in the software engineering side of semiconductors (compilers, synthesis, placement and routing, layout viewers, or verification frameworks), UofT ASIC announces open-source CAD and EDA contribution opportunities as they arise.

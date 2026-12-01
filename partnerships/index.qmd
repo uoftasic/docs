@@ -1,0 +1,45 @@
+---
+title: "Sponsorship and Partnerships"
+subtitle: "How industry and academic partners support undergraduate silicon engineering at the University of Toronto."
+---
+
+UofT ASIC partners with semiconductor companies, EDA vendors, foundries, and peer universities to give undergraduate students real-world tapeout and hardware engineering experience.
+
+## Why partner with UofT ASIC
+
+- **Specialized hardware talent**: Connect directly with undergraduate students building hands-on skills in digital and analog IC design, FPGA prototyping, pre-silicon verification, PCB bring-up, and open-source EDA tooling.
+- **Cross-Canada reach**: Engage students at the University of Toronto and across Canada through our [CanMUX](../initiatives/canmux.qmd) inter-university network (including UWaterloo, UCalgary, and York University).
+- **Real engineering impact**: Support open-source silicon education and fund undergraduate chips sent to physical fabrication.
+
+## Partnership pathways
+
+We work with partners across flexible formats tailored to your goals:
+
+- **Monetary sponsorship**: Direct funding supporting event logistics, IC Hackathon prizes, CanMUX hosting, and silicon tapeout shuttle costs.
+- **Product and software (in-kind)**: Access to EDA tools, FPGA or lab development boards, test instrumentation, or compute resources.
+- **Mentorship, lectures, and judging**: Engineers can deliver a technical guest lecture, mentor Design Kompetition teams, or judge submissions at the spring IC Hackathon.
+
+## Sponsorship tiers (2026 to 2027)
+
+Tiers can be customized to match specific recruiting, workshop, or project-mentorship goals.
+
+| Benefit | Iron (\$500) | Bronze (\$1,000) | Silver (\$2,500) | Gold (\$5,000) | Platinum (\$7,500+) |
+| --- | --- | --- | --- | --- | --- |
+| Logo on website and banners | Included | Included | Included | Included | Included |
+| Social media promotion | Group post | Group post | Dedicated post | Dedicated post | Multiple dedicated posts |
+| Resume book access | 1 event | All events | All events | All events | All events (early access) |
+| Company material distribution | Not included | Included | Included | Included | Included |
+| Company-branded booth | Not included | Not included | 1 event (Hackathon) | 2 events | All major events (incl. CanMUX) |
+| Host a technical workshop | Not included | Not included | Included | Included | Included |
+| Judge at IC Hackathon | Not included | Not included | Not included | Included | Included |
+| Sponsor a custom prize category | Not included | Not included | Not included | Included | Included |
+| Keynote speech at CanMUX | Not included | Not included | Not included | Not included | Included |
+| Direct project and tapeout mentorship | Not included | Not included | Not included | Not included | Included |
+
+## Contact for partnerships
+
+To request our full sponsorship package or discuss a custom partnership, reach out to the executive team:
+
+- **General and partnerships email**: [team@uoftasic.com](mailto:team@uoftasic.com)
+- **IEEE U of T sponsorship email**: [asic@ieee.utoronto.ca](mailto:asic@ieee.utoronto.ca)
+- **Main website**: [uoftasic.com](https://uoftasic.com)

@@ -1,0 +1,27 @@
+---
+title: "IC Hackathon"
+subtitle: "Our annual seven-day undergraduate integrated circuit design sprint during spring reading week."
+---
+
+The **UofT ASIC IC Hackathon** is our flagship week-long hardware design sprint held during **spring reading week**. Designed to make chip design approachable for students across experience levels, the event combines rapid onboarding workshops, hands-on mentorship, and a competitive design submission at the end of seven days.
+
+## How it works
+
+1. **Kickoff and onboarding workshops**: Participants get set up with the open-source silicon tools and attend crash-course sessions covering digital and analog workflows.
+2. **Seven-day design sprint**: Teams design, simulate, and iterate on an original IC project with 1-on-1 guidance from UofT ASIC mentors and industry engineers.
+3. **Submission and judging**: Teams present their architecture, verification results, and layout progress to a panel of academic and industry judges for awards and sponsored prize categories.
+
+## History
+
+Our inaugural IC Hackathon in **2026** demonstrated how much undergraduate students can accomplish in a single week when given open-source tools and structured mentorship, establishing the hackathon as an annual cornerstone of UofT ASIC's spring calendar.
+
+## Getting involved
+
+- **Students**: Watch the [Luma event calendar](https://lu.ma/uoft-asic) and [UofT ASIC Discord](https://discord.gg/hrJnP5UsGz) for registration dates ahead of spring reading week.
+- **Organizers**: We recruit subteam directors and volunteers to help plan logistics, workshops, and sponsorships. See [Membership and Roles](../membership/index.qmd).
+- **Industry sponsors and judges**: Companies can host a technical workshop, provide judges and mentors, or sponsor a custom prize category. See [Sponsorship and Partnerships](../partnerships/index.qmd).
+
+::: {.callout-note}
+## Placeholder section
+Add links to past hackathon schedules, judging rubrics, Devpost archives, and winning submissions here after each annual run.
+:::

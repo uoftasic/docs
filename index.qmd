@@ -1,0 +1,93 @@
+---
+pagetitle: "UofT ASIC Documentation"
+toc: false
+page-layout: full
+---
+
+::: {.docs-header}
+::: {.docs-header-copy}
+# UofT ASIC Documentation
+
+Public team handbook covering the University of Toronto ASIC Design Team's mission, organizational structure, initiatives, membership pathways, sponsorships, and operations.
+
+[Explore our initiatives →](initiatives/index.qmd){.docs-cta}
+:::
+
+::: {.docs-header-mark}
+![](assets/brand/mark-layers.svg){fig-alt="UofT ASIC maple leaf grid mark"}
+:::
+:::
+
+::: {.callout-note}
+## Looking for EDA tools, courses, or chip design guides?
+All technical coursework (`IC101`, Analog and Digital tracks, `IC102`, `PCB101`) and the shared open-source Docker workbench live at **[edu.uoftasic.com](https://edu.uoftasic.com)**. This site documents team-level organization, programs, and governance.
+:::
+
+## Documentation sections
+
+::: {.docs-directory}
+
+::: {.docs-entry}
+### Organization and mission
+Why UofT ASIC exists, our core mission, milestones to date, and how our public web platforms fit together.
+
+[Read team overview →](organization/index.qmd){.docs-entry-link}
+:::
+
+::: {.docs-entry}
+### Team structure and governance
+Executive leadership, subteam directorships, reporting lines, and how rolling decisions and initiatives are coordinated.
+
+[View structure →](organization/structure.qmd){.docs-entry-link}
+:::
+
+::: {.docs-entry}
+### Initiatives and programs
+Overview of our four annual pillars: education, chip design competitions and hackathons, FOSSi tooling, and community events.
+
+[Explore initiatives →](initiatives/index.qmd){.docs-entry-link}
+:::
+
+::: {.docs-entry}
+### Design Kompetition
+How student teams propose, scope, review, and develop original IC designs toward a six-month silicon tapeout milestone.
+
+[Read program guide →](initiatives/design-kompetition.qmd){.docs-entry-link}
+:::
+
+::: {.docs-entry}
+### Membership and roles
+Year-round general membership, rolling subteam directorship recruitment, expectations, and how to get involved.
+
+[See membership info →](membership/index.qmd){.docs-entry-link}
+:::
+
+::: {.docs-entry}
+### Sponsorship and partnerships
+Industry sponsorship pathways, 2026 to 2027 sponsorship tiers, mentorship opportunities, and university partnerships.
+
+[View partnerships →](partnerships/index.qmd){.docs-entry-link}
+:::
+
+:::
+
+::: {.docs-split}
+
+::: {}
+## Across UofT ASIC
+
+- [uoftasic.com](https://uoftasic.com): Main public website, taped-out project showcases, blog posts, and join links.
+- [edu.uoftasic.com](https://edu.uoftasic.com): Self-paced analog, digital, and PCB courses plus the shared SKY130 open-source workbench.
+- [Luma event calendar](https://lu.ma/uoft-asic): Upcoming workshops, guest lectures, IC Jam Seshes, and hackathon dates.
+- [Brand, channels, and infrastructure](operations/index.qmd): Official logos, communication channels, and repository map.
+:::
+
+::: {.docs-surface-note}
+## Maintain this handbook
+
+This documentation repository is maintained openly by UofT ASIC directors and members. Use **Edit this page** or **Report an issue** on any page to propose updates to policies, initiatives, or subteam documentation.
+
+[Read the contributing guide →](operations/contributing.qmd){.docs-entry-link}
+:::
+
+:::

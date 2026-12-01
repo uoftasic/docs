@@ -1,0 +1,45 @@
+---
+title: "Brand, Channels, and Infrastructure"
+subtitle: "Official UofT ASIC visual identity, web properties, and communication channels."
+---
+
+This page documents UofT ASIC's official brand assets, communication channels, and web infrastructure maintained by the **Webmaster** and **Socials and Graphics** subteams.
+
+## Visual identity and brand assets
+
+::: {.brand-lockup-box}
+![](../assets/brand/lockup.svg){fig-alt="UofT ASIC, Undergraduate IC Design" width="250"}
+:::
+
+Our visual mark is a 13x13 manufacturing-grid maple leaf paired with the University of Toronto color palette:
+
+| Token | Hex | Usage |
+| --- | --- | --- |
+| U of T Blue (primary) | `#1E3765` | Primary brand mark, headings, navigation accents, footers |
+| Teal | `#007FA3` | Secondary accents, digital track highlights, callout indicators |
+| Gold | `#F1C500` | Primary high-contrast accents and milestone highlights |
+| Purple | `#6D247A` | Analog track highlights and in-design status markers |
+| Red | `#DC4633` | Caution notices and critical alerts |
+
+Official SVG files (`favicon.svg`, `mark.svg`, `mark-cells.svg`, `mark-layers.svg`, and `lockup.svg`) are stored in `assets/brand/` in this repository and kept in sync with [uoftasic/uoftasic.github.io](https://github.com/uoftasic/uoftasic.github.io).
+
+## Web properties and repositories
+
+| Resource | URL | Maintained by |
+| --- | --- | --- |
+| Main website | [uoftasic.com](https://uoftasic.com) | Webmaster (`uoftasic/uoftasic.github.io`) |
+| Education portal | [edu.uoftasic.com](https://edu.uoftasic.com) | Education and Webmaster (`uoftasic/edu`) |
+| Team documentation | `docs.uoftasic.com` | All directors (`uoftasic/docs`) |
+| GitHub organization | [github.com/uoftasic](https://github.com/uoftasic) | Executive and Webmaster |
+
+## Official communication channels
+
+- **Discord**: [discord.gg/hrJnP5UsGz](https://discord.gg/hrJnP5UsGz) (primary day-to-day hub for members and subteams)
+- **Events (Luma)**: [lu.ma/uoft-asic](https://lu.ma/uoft-asic) (workshops, guest lectures, IC Jam Seshes, and hackathon signups)
+- **Instagram**: [@uoftasic](https://www.instagram.com/uoftasic)
+- **General email**: [team@uoftasic.com](mailto:team@uoftasic.com)
+- **Sponsorship email**: [asic@ieee.utoronto.ca](mailto:asic@ieee.utoronto.ca)
+
+## Updating these docs
+
+To add or revise pages in this handbook, see [Maintaining This Documentation](contributing.qmd).

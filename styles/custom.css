@@ -1,0 +1,626 @@
+/* ==========================================================================
+   UofT ASIC Documentation — Design System
+   Two font families (IBM Plex Sans + IBM Plex Mono), strict 3-size body scale
+   (--text-heading, --text-body, --text-sm), official UofT ASIC palette.
+   ========================================================================== */
+
+:root {
+  --text-display: clamp(2rem, 3.2vw, 2.65rem);
+  --text-heading: 1.375rem; /* 22px */
+  --text-body: 1rem;        /* 16px */
+  --text-sm: 0.875rem;      /* 14px — zero sub-13px copy */
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--asic-sans);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: var(--asic-ink);
+  background-color: var(--asic-bg);
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Navigation & Masthead ---------- */
+
+.navbar {
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+}
+
+.navbar-logo {
+  width: 26px;
+  height: 26px;
+  max-height: 26px;
+  margin-right: 0.55rem;
+}
+
+.navbar-brand {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+  transition: color 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Sidebar & TOC */
+.sidebar,
+.sidebar .sidebar-item,
+.sidebar .sidebar-link,
+#TOC,
+#TOC a,
+.toc-actions,
+.toc-actions a {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.sidebar-item-section > .sidebar-item-container > .sidebar-link,
+.sidebar-item-section > .sidebar-item-container > .sidebar-item-text {
+  font-weight: 600;
+  color: var(--asic-ink);
+}
+
+#TOC .toc-title,
+.toc-actions h2 {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--asic-ink);
+}
+
+/* Breadcrumbs — clean, borderless in both light and dark modes */
+.breadcrumb,
+.quarto-page-breadcrumbs .breadcrumb {
+  background-color: transparent !important;
+  padding: 0;
+  margin-bottom: 0.75rem;
+  font-size: var(--text-sm);
+}
+
+.breadcrumb-item,
+.breadcrumb-item a {
+  color: var(--asic-ink-muted);
+  text-decoration: none;
+}
+
+.breadcrumb-item a:hover {
+  color: var(--asic-blue);
+  text-decoration: underline;
+}
+
+/* ---------- Typographic Hierarchy (Strict 3-Size Body Scale) ---------- */
+
+main.content {
+  padding-top: 1.75rem;
+}
+
+main.content h1,
+.quarto-title h1.title {
+  font-family: var(--asic-sans);
+  font-size: var(--text-display);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--asic-ink);
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+  border-bottom: none;
+}
+
+.quarto-title p.subtitle {
+  font-family: var(--asic-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--asic-ink-muted);
+  max-width: 65ch;
+  margin-top: 0;
+  margin-bottom: 1.75rem;
+}
+
+main.content h2 {
+  font-family: var(--asic-sans);
+  font-size: var(--text-heading);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--asic-ink);
+  margin-top: 2.25rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--asic-rule);
+}
+
+main.content h3 {
+  font-family: var(--asic-sans);
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--asic-ink);
+  margin-top: 1.5rem;
+  margin-bottom: 0.45rem;
+}
+
+/* Consistent body scale across all paragraphs and lists */
+main.content p,
+main.content ul,
+main.content ol,
+main.content li {
+  font-size: var(--text-body);
+  line-height: 1.65;
+}
+
+main.content > p,
+main.content section > p,
+main.content section > ul,
+main.content section > ol {
+  max-width: 65ch;
+}
+
+main.content li {
+  margin-bottom: 0.3rem;
+}
+
+main.content a {
+  text-underline-offset: 2px;
+  transition: color 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- Landing Page Front Sheet (No Marketing Hero Banner) ---------- */
+
+.docs-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  padding-bottom: 2rem;
+  margin-bottom: 2.25rem;
+  border-bottom: 2px solid var(--asic-blue);
+}
+
+@media (min-width: 900px) {
+  .docs-header {
+    grid-template-columns: minmax(0, 1fr) 120px;
+    gap: 2.5rem;
+  }
+}
+
+.docs-header h1 {
+  margin-bottom: 0.75rem;
+}
+
+.docs-header-copy p {
+  color: var(--asic-ink-muted);
+  max-width: 58ch;
+  margin-bottom: 1.35rem;
+}
+
+.docs-header-mark {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .docs-header-mark {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .docs-header-mark img {
+    width: 96px;
+    height: 96px;
+    display: block;
+  }
+}
+
+.docs-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background-color: var(--asic-cta-bg);
+  color: var(--asic-cta-fg) !important;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none !important;
+  padding: 0.65rem 1.2rem;
+  border-radius: 3px;
+  border: 1px solid transparent;
+  transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.docs-cta:hover,
+.docs-cta:focus-visible {
+  background-color: var(--asic-cta-bg-hover);
+  color: var(--asic-cta-fg) !important;
+  transform: translateY(-1px);
+}
+
+/* Hairline-divided documentation directory (zero bordered card cages) */
+main.content #documentation-sections > h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0.6rem;
+}
+
+.docs-directory {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem 2.25rem;
+  margin-top: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .docs-directory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1120px) {
+  .docs-directory {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.docs-entry {
+  padding-top: 1rem;
+  border-top: 1px solid var(--asic-rule);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.docs-entry h3 {
+  margin-top: 0;
+  margin-bottom: 0.45rem;
+  font-size: var(--text-body);
+  font-weight: 600;
+}
+
+.docs-entry p {
+  font-size: var(--text-body);
+  color: var(--asic-ink-muted);
+  margin-bottom: 0.85rem;
+  max-width: none;
+}
+
+.docs-entry-link {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--asic-blue);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.docs-entry-link:hover {
+  color: var(--asic-teal-ink);
+  text-decoration: underline;
+  transform: translateX(2px);
+}
+
+/* Below-the-fold asymmetric reference row */
+.docs-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--asic-rule);
+}
+
+@media (min-width: 900px) {
+  .docs-split {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 3rem;
+  }
+}
+
+main.content .docs-split h2 {
+  margin-top: 0;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.docs-quick-links {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.75rem 0 0;
+}
+
+.docs-quick-links li {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--asic-rule-subtle);
+  margin-bottom: 0;
+}
+
+.docs-quick-links li:last-child {
+  border-bottom: none;
+}
+
+.docs-quick-links a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.docs-quick-links a:hover {
+  text-decoration: underline;
+}
+
+.docs-surface-note {
+  background-color: var(--asic-surface);
+  padding: 1.35rem 1.5rem;
+  border-radius: 3px;
+  border-left: 3px solid var(--asic-teal);
+  align-self: start;
+}
+
+main.content .docs-surface-note section {
+  margin-top: 0;
+}
+
+main.content .docs-surface-note h2 {
+  font-size: var(--text-body);
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.docs-surface-note p {
+  color: var(--asic-ink-muted);
+  margin-bottom: 0.75rem;
+}
+
+.docs-surface-note p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Tables (Clean Technical Reference Tables) ---------- */
+
+main.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0 1.75rem;
+  font-family: var(--asic-sans);
+  font-size: var(--text-body);
+  font-variant-numeric: tabular-nums;
+}
+
+main.content table thead th {
+  background-color: var(--asic-surface);
+  color: var(--asic-ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  border-top: none;
+  border-bottom: 2px solid var(--asic-blue);
+  padding: 0.65rem 0.9rem;
+  text-align: left;
+}
+
+main.content table thead th a,
+main.content table thead th a:hover {
+  color: var(--asic-ink);
+  text-decoration: none;
+}
+
+main.content table tbody td {
+  border-bottom: 1px solid var(--asic-rule-subtle);
+  padding: 0.7rem 0.9rem;
+  vertical-align: top;
+}
+
+main.content table tbody tr:hover {
+  background-color: var(--asic-surface);
+}
+
+/* Semantic status cells strictly for data tables */
+.status-cell {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 3px;
+  white-space: nowrap;
+  background-color: var(--asic-surface);
+  color: var(--asic-ink);
+}
+
+.status-cell--in-design {
+  background-color: var(--asic-purple);
+  color: #FFFFFF;
+}
+
+.status-cell--verification {
+  background-color: var(--asic-teal);
+  color: #FFFFFF;
+}
+
+.status-cell--taped-out {
+  background-color: #1E3765;
+  color: #FFFFFF;
+}
+
+.status-cell--silicon-back {
+  background-color: var(--asic-yellow);
+  color: #14171F;
+}
+
+/* ---------- Borderless Tabsets (Eliminate Nested Card Cages) ---------- */
+
+.panel-tabset {
+  margin: 1.25rem 0 1.75rem;
+}
+
+.panel-tabset .nav-tabs {
+  border-bottom: 1px solid var(--asic-rule);
+  gap: 0.25rem;
+}
+
+.panel-tabset .nav-tabs .nav-link {
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--asic-ink-muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  padding: 0.55rem 0.95rem;
+  margin-bottom: -1px;
+  transition: color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.panel-tabset .nav-tabs .nav-link:hover {
+  color: var(--asic-ink);
+}
+
+.panel-tabset .nav-tabs .nav-link.active {
+  color: var(--asic-blue);
+  font-weight: 600;
+  border-bottom-color: var(--asic-blue);
+  background: transparent;
+}
+
+.panel-tabset .tab-content {
+  border: none;
+  padding: 1rem 0 0;
+  background: transparent;
+}
+
+/* ---------- Callouts, Code, Blockquotes, Diagrams ---------- */
+
+div.callout {
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  border-left-width: 3px;
+  border-radius: 3px;
+  background-color: var(--asic-surface);
+  box-shadow: none;
+  margin: 1.35rem 0;
+}
+
+div.callout .callout-header {
+  background-color: transparent;
+  font-size: var(--text-body);
+  font-weight: 600;
+  padding-top: 0.75rem;
+  padding-bottom: 0.25rem;
+}
+
+div.callout .callout-body-container {
+  font-size: var(--text-body);
+  padding-bottom: 0.75rem;
+}
+
+blockquote {
+  border-left: 3px solid var(--asic-teal);
+  padding-left: 1rem;
+  color: var(--asic-ink-muted);
+}
+
+code, pre, kbd, samp {
+  font-family: var(--asic-mono);
+}
+
+p code, li code, td code {
+  font-size: 0.9em;
+  background-color: var(--asic-surface);
+  padding: 0.12em 0.38em;
+  border-radius: 3px;
+}
+
+div.sourceCode {
+  background-color: var(--asic-surface);
+  border: 1px solid var(--asic-rule);
+  border-radius: 3px;
+  margin: 1rem 0 1.4rem;
+}
+
+pre.sourceCode {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  padding: 0.95rem 1.1rem;
+  margin: 0;
+}
+
+.mermaid {
+  margin: 1.5rem 0;
+}
+
+/* Brand lockup on About page */
+.brand-lockup-box {
+  display: inline-block;
+  background-color: #FFFFFF;
+  border: 1px solid var(--asic-rule);
+  border-radius: 3px;
+  padding: 0.85rem 1.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.brand-lockup-box p,
+.brand-lockup-box figure {
+  margin: 0;
+}
+
+/* ---------- Footer & Prev/Next ---------- */
+
+.page-navigation {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--asic-rule);
+  font-size: var(--text-sm);
+}
+
+.nav-footer {
+  font-size: var(--text-sm);
+  padding-top: 1.1rem;
+  padding-bottom: 1.1rem;
+}
+
+.nav-footer .toc-actions ul {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center !important;
+  gap: 0.45rem 1.25rem;
+  padding: 0 !important;
+  margin: 0.5rem 0 0;
+  list-style: none;
+}
+
+.nav-footer .toc-actions li {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.nav-footer .toc-actions a {
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

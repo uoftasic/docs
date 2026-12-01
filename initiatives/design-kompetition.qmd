@@ -1,0 +1,39 @@
+---
+title: "Design Kompetition"
+subtitle: "UofT ASIC's rolling student project program from proposal to physical silicon tapeout."
+---
+
+The **Design Kompetition** is UofT ASIC's flagship year-round project track. Students pitch, scope, and develop original integrated circuit designs on a rolling basis with the goal of reaching a physical silicon tapeout on an open shuttle (such as Tiny Tapeout) roughly six months into development.
+
+## Program phases
+
+### Proposal phase
+
+Any U of T student or group of students can submit a project proposal on a rolling basis. A strong proposal clearly outlines:
+
+- **Project scope and goals**: What the chip does, target track (digital, analog, or mixed-signal), and why it is feasible within shuttle area and pin constraints.
+- **Technical foundation**: Reference to existing designs, prior art, or relevant UofT ASIC courses and repositories.
+- **Milestones and timeline**: Realistic checkpoints from architecture and simulation through layout, verification, and shuttle freeze.
+- **Team and director involvement**: Proposed team structure, skills needed, and where mentorship or director oversight will help.
+
+### Development phase
+
+Once a proposal is accepted, the team onboards onto a dedicated repository under [github.com/uoftasic](https://github.com/uoftasic) and progresses through structured milestones:
+
+1. **Architecture and specification**: Finalize interfaces, block diagrams, and verification criteria.
+2. **Design and verification**: Implement RTL or schematics and validate behavior through simulation.
+3. **Physical implementation and optimization**: Complete hardening or custom layout, DRC/LVS signoff, and shuttle precheck.
+4. **Tapeout submission and bring-up**: Submit to the target shuttle and prepare documentation for lab testing once chips return.
+
+::: {.callout-note}
+## Technical prerequisites
+Before pushing to a team Tiny Tapeout repository, project members are expected to complete the relevant technical workflow course (`IC102-A` for analog or `IC102-D` for digital) at [edu.uoftasic.com](https://edu.uoftasic.com).
+:::
+
+## Past and active outcomes
+
+Completed and active chip projects are showcased publicly at [uoftasic.com/projects](https://uoftasic.com/projects/), including **SimProc** (taped out on Tiny Tapeout `TTSKY25b` in November 2025) and **tinyCGRA**.
+
+## Sponsoring a project
+
+Industry sponsors at the Platinum tier can directly sponsor a Design Kompetition team's tapeout costs and provide engineering mentorship throughout the six-month cycle. See [Sponsorship and Partnerships](../partnerships/index.qmd) for details.

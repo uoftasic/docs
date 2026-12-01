@@ -1,0 +1,132 @@
+/*-- scss:defaults --*/
+
+// UofT ASIC Light Theme — official UofT ASIC palette (uoftasic.com)
+$primary: #1E3765;
+$secondary: #007FA3;
+$info: #007FA3;
+$warning: #F1C500;
+$danger: #DC4633;
+
+$body-bg: #FFFFFF;
+$body-color: #14171F;
+$link-color: #1E3765;
+$link-hover-color: #006687;
+$border-color: #DDE2EA;
+
+$border-radius: 3px;
+$border-radius-sm: 3px;
+$border-radius-lg: 4px;
+
+$font-family-sans-serif: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$font-size-root: 16px;
+$font-size-base: 1rem;
+$line-height-base: 1.65;
+
+// Clean white masthead matching uoftasic.com
+$navbar-bg: #FFFFFF;
+$navbar-fg: #14171F;
+$navbar-hl: #1E3765;
+
+// Cool grey sidebar surface biased toward U of T Blue
+$sidebar-bg: #F4F6F9;
+$sidebar-fg: #3F4756;
+$sidebar-hl: #1E3765;
+
+// Deep U of T Blue footer matching uoftasic.com
+$footer-bg: #1E3765;
+$footer-fg: #DCE5F2;
+
+$code-bg: #F4F6F9;
+$code-color: #1E3765;
+
+$callout-color-note: #1E3765;
+$callout-color-tip: #007FA3;
+$callout-color-warning: #B58900;
+$callout-color-important: #DC4633;
+$callout-color-caution: #DC4633;
+
+/*-- scss:rules --*/
+
+:root {
+  --asic-blue: #1E3765;
+  --asic-blue-hover: #15284A;
+  --asic-teal: #007FA3;
+  --asic-teal-ink: #006687;
+  --asic-red: #DC4633;
+  --asic-purple: #6D247A;
+  --asic-yellow: #F1C500;
+
+  --asic-bg: #FFFFFF;
+  --asic-surface: #F4F6F9;
+  --asic-surface-hover: #EAF0F7;
+  --asic-ink: #14171F;
+  --asic-ink-muted: #4C5462;
+  --asic-rule: #DDE2EA;
+  --asic-rule-subtle: #ECEFF4;
+
+  --asic-cta-bg: #1E3765;
+  --asic-cta-bg-hover: #15284A;
+  --asic-cta-fg: #FFFFFF;
+
+  --asic-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --asic-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.navbar {
+  background-color: var(--asic-bg);
+  border-bottom: 1px solid var(--asic-rule);
+}
+
+.navbar-brand,
+.navbar-title {
+  color: var(--asic-ink) !important;
+}
+
+.navbar .nav-link,
+.navbar .quarto-navbar-tools .quarto-navigation-tool {
+  color: var(--asic-ink-muted) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .quarto-navbar-tools .quarto-navigation-tool:hover {
+  color: var(--asic-ink) !important;
+}
+
+.navbar .nav-link.active {
+  color: var(--asic-ink-muted) !important;
+}
+
+.navbar .nav-link.active:hover {
+  color: var(--asic-ink) !important;
+}
+
+.sidebar {
+  background-color: var(--asic-surface);
+  border-right: 1px solid var(--asic-rule);
+}
+
+.sidebar .sidebar-item a.active {
+  color: var(--asic-blue) !important;
+  font-weight: 600;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
+  color: var(--asic-blue);
+  border-left-color: var(--asic-blue);
+  font-weight: 600;
+}
+
+.nav-footer {
+  background-color: var(--asic-blue);
+  color: #DCE5F2;
+}
+
+.nav-footer a {
+  color: #DCE5F2;
+}
+
+.nav-footer a:hover {
+  color: #FFFFFF;
+}
