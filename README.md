@@ -50,4 +50,4 @@ To enable deployment on GitHub:
 
 1. Open **Settings -> Pages** in the repository.
 2. Under **Build and deployment -> Source**, select **GitHub Actions**.
-3. If using a custom domain (for example, `docs.uoftasic.com`), configure it in **Settings -> Pages** and update `website.site-url` in `_quarto.yml`.
+3. Under **Custom domain**, set `docs.uoftasic.com` (matching `website.site-url` in `_quarto.yml`).

@@ -29,7 +29,7 @@ Official SVG files (`favicon.svg`, `mark.svg`, `mark-cells.svg`, `mark-layers.sv
 | --- | --- | --- |
 | Main website | [uoftasic.com](https://uoftasic.com) | Webmaster (`uoftasic/uoftasic.github.io`) |
 | Education portal | [edu.uoftasic.com](https://edu.uoftasic.com) | Education and Webmaster (`uoftasic/edu`) |
-| Team documentation | `docs.uoftasic.com` | All directors (`uoftasic/docs`) |
+| Team documentation | [docs.uoftasic.com](https://docs.uoftasic.com) | All directors (`uoftasic/docs`) |
 | GitHub organization | [github.com/uoftasic](https://github.com/uoftasic) | Executive and Webmaster |
 
 ## Official communication channels

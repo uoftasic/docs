@@ -28,4 +28,4 @@ UofT ASIC splits public information across three dedicated properties so each si
 | --- | --- | --- |
 | [uoftasic.com](https://uoftasic.com) | Public front door, taped-out project showcase, blog writing, and join page | Prospective members, general public, industry |
 | [edu.uoftasic.com](https://edu.uoftasic.com) | Self-paced technical courses (`IC101`, `AD101` to `AD202`, `DD101` to `DD202`, `IC102`, `PCB101`) and Docker EDA workbench | Students learning IC design and preparing tapeouts |
-| `docs.uoftasic.com` (this site) | Team-level handbook covering organization, initiatives, governance, membership, partnerships, and operations | Members, directors, sponsors, partner schools |
+| [docs.uoftasic.com](https://docs.uoftasic.com) (this site) | Team-level handbook covering organization, initiatives, governance, membership, partnerships, and operations | Members, directors, sponsors, partner schools |

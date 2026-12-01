@@ -8,8 +8,7 @@ execute:
 website:
   title: "UofT ASIC Docs"
   description: "Public organizational documentation, initiatives, governance, and handbook for the University of Toronto ASIC Design Team."
-  # Update site-url if deploying to a custom domain (e.g., https://docs.uoftasic.com)
-  site-url: https://uoftasic.github.io/docs
+  site-url: https://docs.uoftasic.com
   repo-url: https://github.com/uoftasic/docs
   repo-branch: main
   repo-actions: [edit, source, issue]
