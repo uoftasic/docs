@@ -16,11 +16,13 @@ All course modules, exercises, and setup guides for the Docker EDA workbench liv
 
 At a team-program level, the curriculum is organized into three tracks:
 
+::: {.table-responsive}
 | Track | Scope | Course portal |
 | --- | --- | --- |
 | Onboarding and core | Tool setup (`IC101`), Tiny Tapeout repository workflows (`IC102-A` and `IC102-D`), and KiCad PCB bring-up (`PCB101`) | [edu.uoftasic.com](https://edu.uoftasic.com) |
 | Analog track | Signals, SKY130 passive and nonlinear devices, custom layout, and mixed-signal design (`AD101` through `AD202`) | [edu.uoftasic.com](https://edu.uoftasic.com) |
 | Digital track | Digital logic, SystemVerilog on FPGAs and ASICs, cocotb and UVM verification, HLS, and computer architecture (`DD101` through `DD202`) | [edu.uoftasic.com](https://edu.uoftasic.com) |
+:::
 
 Course authoring, maintenance, and mentoring are coordinated by the **Education Director** and course contributors using our public [course template](https://uoftasic.com/course-template/) and [workspace repository](https://github.com/uoftasic/workspace).
 

@@ -7,6 +7,7 @@ UofT ASIC's work runs across four pillars during the academic year: learning abo
 
 ## Program summary
 
+::: {.table-responsive}
 | Pillar | Initiative | Cadence | Overview |
 | --- | --- | --- | --- |
 | Learning about IC design | [Education series and guest lectures](education-and-fossi.qmd) | Year-round | Self-paced courses hosted at [edu.uoftasic.com](https://edu.uoftasic.com) plus industry and academic guest talks |
@@ -15,6 +16,7 @@ UofT ASIC's work runs across four pillars during the academic year: learning abo
 | Growing the tools | [FOSSi Foundation contributions](education-and-fossi.qmd#fossi-foundation-contributions) | Announced as opportunities open | Open-source CAD and EDA software contributions supporting the broader silicon community |
 | Building a community | [CanMUX](canmux.qmd) | Annual conference | Cross-Canada undergraduate IC design expo co-organized with partner universities |
 | Building a community | [Socials, graphics, and webmaster](../operations/index.qmd) | Year-round | Outreach, visual identity, and web infrastructure supporting all team programs |
+:::
 
 ## Choosing where to participate
 

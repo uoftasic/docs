@@ -13,6 +13,7 @@ This page documents UofT ASIC's official brand assets, communication channels, a
 
 Our visual mark is a 13x13 manufacturing-grid maple leaf paired with the University of Toronto color palette:
 
+::: {.table-responsive}
 | Token | Hex | Usage |
 | --- | --- | --- |
 | U of T Blue (primary) | `#1E3765` | Primary brand mark, headings, navigation accents, footers |
@@ -20,17 +21,20 @@ Our visual mark is a 13x13 manufacturing-grid maple leaf paired with the Univers
 | Gold | `#F1C500` | Primary high-contrast accents and milestone highlights |
 | Purple | `#6D247A` | Analog track highlights and in-design status markers |
 | Red | `#DC4633` | Caution notices and critical alerts |
+:::
 
 Official SVG files (`favicon.svg`, `mark.svg`, `mark-cells.svg`, `mark-layers.svg`, and `lockup.svg`) are stored in `assets/brand/` in this repository and kept in sync with [uoftasic/uoftasic.github.io](https://github.com/uoftasic/uoftasic.github.io).
 
 ## Web properties and repositories
 
+::: {.table-responsive}
 | Resource | URL | Maintained by |
 | --- | --- | --- |
 | Main website | [uoftasic.com](https://uoftasic.com) | Webmaster (`uoftasic/uoftasic.github.io`) |
 | Education portal | [edu.uoftasic.com](https://edu.uoftasic.com) | Education and Webmaster (`uoftasic/edu`) |
 | Team documentation | [docs.uoftasic.com](https://docs.uoftasic.com) | All directors (`uoftasic/docs`) |
 | GitHub organization | [github.com/uoftasic](https://github.com/uoftasic) | Executive and Webmaster |
+:::
 
 ## Official communication channels
 

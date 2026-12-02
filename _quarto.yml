@@ -64,9 +64,9 @@ website:
           - initiatives/ic-hackathon.qmd
           - initiatives/canmux.qmd
           - initiatives/education-and-fossi.qmd
-      - section: "Membership"
+      - text: "Membership"
         href: membership/index.qmd
-      - section: "Partnerships"
+      - text: "Partnerships"
         href: partnerships/index.qmd
       - section: "Operations"
         href: operations/index.qmd

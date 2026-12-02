@@ -20,6 +20,7 @@ flowchart LR
 
 ## Leadership and subteam roles
 
+::: {.table-responsive}
 | Role or subteam | Responsibilities | Recruitment |
 | --- | --- | --- |
 | Executive leadership | Team strategy, university and industry relations, shuttle coordination, and budget oversight (led by **Vraj Prajapati** and **Saptarshi Talukdar**) | Annual transition |
@@ -29,6 +30,7 @@ flowchart LR
 | CanMUX U of T liaison | Coordinating with partner Canadian universities (UWaterloo, UCalgary, York University) on the annual undergraduate microelectronics expo | Rolling |
 | Webmaster | Maintaining `uoftasic.com`, `edu.uoftasic.com`, `docs.uoftasic.com`, GitHub organization tooling, and public infrastructure | Rolling |
 | Socials and graphics | Visual design, announcements, event promotion, and community outreach across Instagram, Discord, and Luma | Rolling |
+:::
 
 ## Governance and policies
 

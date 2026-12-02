@@ -101,21 +101,54 @@ $callout-color-caution: #DC4633;
   color: var(--asic-ink) !important;
 }
 
-.sidebar {
+#quarto-sidebar.sidebar-navigation,
+nav.sidebar.sidebar-navigation:not(.rollup) {
   background-color: var(--asic-surface);
   border-right: 1px solid var(--asic-rule);
 }
 
-.sidebar .sidebar-item a.active {
+#quarto-margin-sidebar.margin-sidebar {
+  background-color: transparent;
+  border: none;
+}
+
+#quarto-sidebar .sidebar-item a:hover {
+  color: var(--asic-ink);
+}
+
+#quarto-sidebar .sidebar-item a.active {
   color: var(--asic-blue) !important;
   font-weight: 600;
 }
 
-.sidebar nav[role="doc-toc"] ul > li > a.active,
-.sidebar nav[role="doc-toc"] ul > li > ul > li > a.active {
-  color: var(--asic-blue);
+#quarto-margin-sidebar nav[role="doc-toc"] > ul > li > a {
+  color: var(--asic-ink-muted);
+  border-left-color: var(--asic-rule);
+}
+
+#quarto-margin-sidebar nav[role="doc-toc"] > ul > li > a:hover,
+#quarto-margin-sidebar nav[role="doc-toc"] > ul > li > ul > li > a:hover {
+  color: var(--asic-blue) !important;
+}
+
+#quarto-margin-sidebar nav[role="doc-toc"] > ul > li > a.active,
+#quarto-margin-sidebar nav[role="doc-toc"] > ul > li > ul > li > a.active {
+  color: var(--asic-blue) !important;
   border-left-color: var(--asic-blue);
   font-weight: 600;
+}
+
+#quarto-margin-sidebar .toc-actions a {
+  color: var(--asic-ink-muted);
+}
+
+#quarto-margin-sidebar .toc-actions a:hover {
+  color: var(--asic-blue) !important;
+}
+
+.quarto-secondary-nav {
+  background-color: var(--asic-surface) !important;
+  border-bottom: 1px solid var(--asic-rule) !important;
 }
 
 .nav-footer {

@@ -4,19 +4,18 @@ toc: false
 page-layout: full
 ---
 
-::: {.docs-header}
-::: {.docs-header-copy}
-# UofT ASIC Documentation
-
-Public team handbook covering the University of Toronto ASIC Design Team's mission, organizational structure, initiatives, membership pathways, sponsorships, and operations.
-
-[Explore our initiatives →](initiatives/index.qmd){.docs-cta}
-:::
-
-::: {.docs-header-mark}
-![](assets/brand/mark-layers.svg){fig-alt="UofT ASIC maple leaf grid mark"}
-:::
-:::
+```{=html}
+<header id="title-block-header" class="quarto-title-block docs-header">
+<div class="docs-header-copy">
+<h1 class="title docs-title">UofT ASIC Documentation</h1>
+<p>Public team handbook covering the University of Toronto ASIC Design Team's mission, organizational structure, initiatives, membership pathways, sponsorships, and operations.</p>
+<p><a href="initiatives/index.html" class="docs-cta">Explore our initiatives →</a></p>
+</div>
+<div class="docs-header-mark">
+<img src="assets/brand/mark-layers.svg" alt="UofT ASIC maple leaf grid mark">
+</div>
+</header>
+```
 
 ::: {.callout-note}
 ## Looking for EDA tools, courses, or chip design guides?

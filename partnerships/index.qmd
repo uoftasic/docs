@@ -23,6 +23,7 @@ We work with partners across flexible formats tailored to your goals:
 
 Tiers can be customized to match specific recruiting, workshop, or project-mentorship goals.
 
+::: {.table-responsive}
 | Benefit | Iron (\$500) | Bronze (\$1,000) | Silver (\$2,500) | Gold (\$5,000) | Platinum (\$7,500+) |
 | --- | --- | --- | --- | --- | --- |
 | Logo on website and banners | Included | Included | Included | Included | Included |
@@ -35,6 +36,7 @@ Tiers can be customized to match specific recruiting, workshop, or project-mento
 | Sponsor a custom prize category | Not included | Not included | Not included | Included | Included |
 | Keynote speech at CanMUX | Not included | Not included | Not included | Not included | Included |
 | Direct project and tapeout mentorship | Not included | Not included | Not included | Not included | Included |
+:::
 
 ## Contact for partnerships
 
