@@ -63,6 +63,7 @@ website:
           - initiatives/design-kompetition.qmd
           - initiatives/ic-hackathon.qmd
           - initiatives/canmux.qmd
+          - initiatives/guest-lectures.qmd
           - initiatives/education-and-fossi.qmd
       - text: "Membership"
         href: membership/index.qmd
