@@ -10,7 +10,7 @@ UofT ASIC's work runs across four pillars during the academic year: learning abo
 ::: {.table-responsive}
 | Pillar | Initiative | Cadence | Overview |
 | --- | --- | --- | --- |
-| Learning about IC design | [Education series and guest lectures](education-and-fossi.qmd) | Year-round | Self-paced courses hosted at [edu.uoftasic.com](https://edu.uoftasic.com) plus industry and academic guest talks |
+| Learning about IC design | [Education series](education-and-fossi.qmd) and [guest lectures](guest-lectures.qmd) | Year-round | Self-paced courses hosted at [edu.uoftasic.com](https://edu.uoftasic.com) plus industry and academic guest talks |
 | Designing ICs | [Design Kompetition](design-kompetition.qmd) | Rolling proposals, ~6-month cycles | Student-pitched IC projects guided from proposal through verification and silicon tapeout |
 | Designing ICs | [IC Hackathon](ic-hackathon.qmd) | Spring reading week (7 days) | Flagship week-long hardware design sprint with onboarding workshops, mentorship, and judging |
 | Growing the tools | [FOSSi Foundation contributions](education-and-fossi.qmd#fossi-foundation-contributions) | Announced as opportunities open | Open-source CAD and EDA software contributions supporting the broader silicon community |

@@ -1,0 +1,74 @@
+---
+title: "Guest Lectures"
+subtitle: "Industry and academic speakers at UofT ASIC: why we host them, who has spoken, and how to give one."
+---
+
+UofT ASIC invites engineers and researchers to speak to our members during the fall and winter terms. A guest lecture is either a talk of one to two hours or a hands-on workshop of two to three hours. Every session is free and open to all University of Toronto students, and no IC design experience is needed to attend.
+
+## Why we host guest lectures
+
+Undergraduate courses at U of T teach the theory behind circuits and computer architecture. They rarely show how a chip gets built at a company: how a team picks an architecture, what goes wrong at tapeout, which tools engineers use every day, and what the jobs look like. Our members design real chips on open-source flows, so they run into these questions long before graduate school, and a speaker from industry can answer them directly.
+
+We host guest lectures to do three things for members:
+
+- Show how chip design is done in practice. Speakers cover what coursework skips, such as design trade-offs on real products, verification and signoff, bring-up, and how teams work.
+- Teach a skill hands-on. In a workshop, students work through a tool or a flow on their own laptops, using the open PDKs they already use for team projects (SKY130, GF180MCU and IHP SG13G2).
+- Connect students with industry. Students meet working engineers, learn which roles exist, and see how work on a student team leads to an internship or a first job.
+
+## Past sessions
+
+| Date | Speaker | Session | Format |
+| --- | --- | --- | --- |
+| Thu Oct 15, 2026 | Desh Singh (Software Fellow), Byron Sinclair (Director of Software) and Ryan Frohar (Manager, Systems Software), OLIX | Building a novel AI accelerator from the ground up | Evening lecture, 6–8 PM, MP 137 |
+| Sat Nov 21, 2026 | Nanik Adnani, StarIC | Full Custom Layout Workshop | Day-long workshop, 10 AM–4 PM, BA B024 |
+| Thu Dec 3, 2026 | CSSIC organizers | The Canadian Student Symposium on Integrated Circuits (Jan 22, 2027, Ottawa) | Guest segment at the fall general meeting |
+| Thu Dec 3, 2026 | Tape Out | Chip design jobs for undergraduates | Guest segment at the fall general meeting |
+
+Upcoming sessions, with dates and RSVPs, are posted on our [Luma calendar](https://lu.ma/uoft-asic).
+
+## Topics
+
+We are open to any topic in or near integrated circuits, and we work with each speaker to fit the talk to our members. Topics members have asked for include:
+
+- how your team designed a chip or accelerator, and the trade-offs behind it;
+- the design flow: digital RTL-to-GDS, analog and full-custom layout, mixed-signal integration, physical design and signoff;
+- verification and test: testbenches, formal methods, FPGA prototyping, post-silicon validation and bring-up;
+- specialized areas such as high-speed I/O and SerDes, data converters, RF and mm-wave, photonics, memory, and EDA software development;
+- careers: what engineers in your role do day to day, what you look for in interns and new graduates, and which student projects carry over to the job.
+
+A workshop can also be built around a tool or flow, with students following along on their laptops. We can run open-source tools in our Docker workbench, and we will set up commercial tools if you can provide access. Talks on research, history, or the business side of semiconductors are welcome too.
+
+## Benefits for speakers and their companies
+
+Our members already design, verify and tape out silicon through the Design Kompetition, the IC Hackathon and our flagship projects. They come to a talk with real questions and need less background than a typical student audience.
+
+Speakers meet students from first through fourth year, well before those students enter the job market, and can share internship and new-graduate openings with the room.
+
+Students tend to keep using the tools and methods they learn on. A workshop on your tool or method gives the next group of engineers working experience with it.
+
+Sessions are listed on our public channels and promoted to members. With the speaker's permission they can be recorded and shared with partner universities across Canada through [CanMUX](canmux.qmd).
+
+## Sponsorship options
+
+A guest lecture needs no sponsorship, and many speakers simply come and talk. Companies that want to do more can support the session or the team directly:
+
+- food and drinks, printed materials, or prizes for a workshop challenge;
+- tool licences, FPGA or development boards, or compute for the hands-on part of a workshop;
+- student silicon, since a typical 2×2-tile Tiny Tapeout design costs more than \$1,000 to fabricate.
+
+A session can also be part of a broader partnership. Silver tier and above includes hosting a technical workshop. The full tiers are on [Sponsorship and Partnerships](../partnerships/index.qmd).
+
+## Support we provide
+
+We handle the logistics, so a speaker only needs to prepare the content. We book the room on the St. George campus, a lecture hall for a talk or a computer lab for a workshop. We promote the session through our Luma calendar, Discord, mailing lists and social media, and we make a graphic for it. Before a workshop, we make sure students arrive with the tools installed and the background they need.
+
+We can stream a talk for a remote speaker or audience. We record it only with your permission, and share the recording only if you agree. We tell you beforehand who is likely to attend and what they already know, and we can review slides with you. Afterwards we share attendance numbers and pass along student questions that the session ran out of time for.
+
+## Setting up a lecture
+
+1. Email [team@uoftasic.com](mailto:team@uoftasic.com) with a topic idea, the format you prefer (talk or workshop), and a few dates that work for you. If it helps, fill in our [guest lecture proposal form](../assets/forms/guest-lecture-proposal.docx) (Word) and attach it. It asks for everything we need to plan and promote the session, and you can leave blank anything you are unsure of.
+2. We set up a short call to agree on the topic, format and audience, and on anything you need from us.
+3. We book the room, create the event page and start promoting it to members, usually two to three weeks before the date.
+4. On the day, we meet you, set up the room and AV, and run the session with you.
+
+The Education Director coordinates guest lectures. See [Team Structure and Governance](../organization/structure.qmd).

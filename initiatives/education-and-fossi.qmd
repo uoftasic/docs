@@ -28,7 +28,7 @@ Course authoring, maintenance, and mentoring are coordinated by the **Education 
 
 ## Guest lectures and workshops
 
-Throughout the fall and winter terms, UofT ASIC hosts guest talks from semiconductor industry engineers and academic researchers that connect classroom theory to professional IC engineering practice.
+Throughout the fall and winter terms, UofT ASIC hosts guest talks from semiconductor industry engineers and academic researchers that connect classroom theory to professional IC engineering practice. See [Guest Lectures](guest-lectures.qmd) for past sessions, topics, and how to give one.
 
 - **Schedule and RSVPs**: All upcoming talks, workshops, and IC Jam Seshes are posted on our [Luma calendar](https://lu.ma/uoft-asic).
 - **Speaking opportunities**: Industry engineers and alumni interested in hosting a guest lecture or technical workshop can reach out via [Sponsorship and Partnerships](../partnerships/index.qmd) or email [team@uoftasic.com](mailto:team@uoftasic.com).
